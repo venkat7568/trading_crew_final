@@ -1,0 +1,845 @@
+[
+  {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd",
+    "sector": "Oil & Gas",
+    "domain": "energy",
+    "main_business": "Diversified conglomerate with interests in energy, petrochemicals, retail, and telecommunications",
+    "products_services": [
+      "Petroleum Refining",
+      "Petrochemicals",
+      "Retail (Reliance Retail)",
+      "Telecommunications (Jio)",
+      "Oil & Gas Exploration"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Reliance Industries is India's largest private sector company. It operates in energy, petrochemicals, natural gas, retail, telecommunications, media, and textiles. The company owns the world's largest refining complex.",
+    "instrument_key": "NSE_EQ|INE002A01018"
+  },
+  {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Services Ltd",
+    "sector": "IT Services",
+    "domain": "technology",
+    "main_business": "Global IT services, consulting and business solutions provider",
+    "products_services": [
+      "Software Development",
+      "IT Consulting",
+      "Cloud Services",
+      "Digital Transformation",
+      "AI/ML Solutions",
+      "Cybersecurity"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "TCS is an Indian multinational IT services and consulting company. It is the largest IT services company in India and one of the largest in the world by market capitalization.",
+    "instrument_key": "NSE_EQ|INE467B01029"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "name": "HDFC Bank Ltd",
+    "sector": "Banking",
+    "domain": "finance",
+    "main_business": "Leading private sector bank providing banking and financial services",
+    "products_services": [
+      "Retail Banking",
+      "Corporate Banking",
+      "Loans",
+      "Credit Cards",
+      "Investment Services",
+      "Insurance",
+      "Wealth Management"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "HDFC Bank is India's largest private sector bank by assets. It provides a wide range of banking and financial services including commercial banking, investment banking, and wealth management.",
+    "instrument_key": "NSE_EQ|INE040A01034"
+  },
+  {
+    "symbol": "INFY",
+    "name": "Infosys Ltd",
+    "sector": "IT Services",
+    "domain": "technology",
+    "main_business": "Global IT consulting and software services company",
+    "products_services": [
+      "Software Development",
+      "IT Consulting",
+      "Cloud Services",
+      "Digital Transformation",
+      "Business Process Outsourcing"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Infosys is a global leader in next-generation digital services and consulting. It enables clients in more than 50 countries to navigate their digital transformation.",
+    "instrument_key": "NSE_EQ|INE009A01021"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "name": "ICICI Bank Ltd",
+    "sector": "Banking",
+    "domain": "finance",
+    "main_business": "Private sector bank offering retail and corporate banking services",
+    "products_services": [
+      "Retail Banking",
+      "Corporate Banking",
+      "Loans",
+      "Credit Cards",
+      "Investment Services",
+      "Treasury Operations"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "ICICI Bank is India's second-largest private sector bank. It offers a wide range of banking products and financial services for corporate and retail customers.",
+    "instrument_key": "NSE_EQ|INE090A01021"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "name": "Hindustan Unilever Ltd",
+    "sector": "FMCG",
+    "domain": "consumer",
+    "main_business": "FMCG company selling home care, personal care, and food products",
+    "products_services": [
+      "Soaps",
+      "Detergents",
+      "Personal Care Products",
+      "Tea",
+      "Ice Cream",
+      "Foods"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Hindustan Unilever is India's largest FMCG company. It is a subsidiary of Unilever and manufactures consumer goods including foods, beverages, cleaning agents, and personal care products.",
+    "instrument_key": "NSE_EQ|INE030A01027"
+  },
+  {
+    "symbol": "ITC",
+    "name": "ITC Ltd",
+    "sector": "FMCG",
+    "domain": "consumer",
+    "main_business": "Diversified conglomerate in FMCG, hotels, paperboards, and agri-business",
+    "products_services": [
+      "Cigarettes",
+      "FMCG Products",
+      "Hotels",
+      "Paperboards & Packaging",
+      "Agri-Business"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "ITC is a diversified conglomerate with presence in FMCG, Hotels, Paperboards, Packaging, and Agri-business. It is one of India's foremost private sector companies.",
+    "instrument_key": "NSE_EQ|INE154A01025"
+  },
+  {
+    "symbol": "SBIN",
+    "name": "State Bank of India",
+    "sector": "Banking",
+    "domain": "finance",
+    "main_business": "Largest public sector bank in India",
+    "products_services": [
+      "Retail Banking",
+      "Corporate Banking",
+      "Loans",
+      "Credit Cards",
+      "Investment Services",
+      "International Banking"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "State Bank of India is an Indian multinational public sector bank. It is the largest bank in India with a market share of over 20% in deposits and loans.",
+    "instrument_key": "NSE_EQ|INE062A01020"
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "name": "Bharti Airtel Ltd",
+    "sector": "Telecom",
+    "domain": "technology",
+    "main_business": "Leading telecommunications services provider",
+    "products_services": [
+      "Mobile Services",
+      "Broadband",
+      "Enterprise Solutions",
+      "Digital Services",
+      "DTH Services"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Bharti Airtel is India's second-largest telecommunications company. It operates in 18 countries across South Asia and Africa, providing mobile, broadband, and enterprise services.",
+    "instrument_key": "NSE_EQ|INE397D01024"
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Ltd",
+    "sector": "Banking",
+    "domain": "finance",
+    "main_business": "Private sector bank offering banking and financial services",
+    "products_services": [
+      "Retail Banking",
+      "Corporate Banking",
+      "Loans",
+      "Credit Cards",
+      "Investment Services",
+      "Wealth Management"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Kotak Mahindra Bank is a leading Indian private sector bank. It provides financial services covering commercial banking, stockbroking, mutual funds, life insurance, and investment banking.",
+    "instrument_key": "NSE_EQ|INE237A01028"
+  },
+  {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd",
+    "sector": "Construction",
+    "domain": "infrastructure",
+    "main_business": "Engineering, construction, manufacturing, and technology conglomerate",
+    "products_services": [
+      "Infrastructure Development",
+      "Power Generation",
+      "Heavy Engineering",
+      "Defense Systems",
+      "IT Services"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Larsen & Toubro is an Indian multinational engaged in EPC Projects, Hi-Tech Manufacturing, and Services. It operates in over 50 countries worldwide.",
+    "instrument_key": "NSE_EQ|INE018A01030"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "name": "Asian Paints Ltd",
+    "sector": "Paints",
+    "domain": "manufacturing",
+    "main_business": "India's largest paint company",
+    "products_services": [
+      "Decorative Paints",
+      "Industrial Coatings",
+      "Automotive Coatings",
+      "Home Improvement Products"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Asian Paints is India's largest paint company and Asia's third-largest paint company. It operates in 15 countries with 26 manufacturing facilities.",
+    "instrument_key": "NSE_EQ|INE021A01026"
+  },
+  {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank Ltd",
+    "sector": "Banking",
+    "domain": "finance",
+    "main_business": "Third largest private sector bank in India",
+    "products_services": [
+      "Retail Banking",
+      "Corporate Banking",
+      "Loans",
+      "Credit Cards",
+      "Investment Services",
+      "Treasury Operations"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Axis Bank is the third largest private sector bank in India. It offers a comprehensive range of financial services to corporate and retail customers.",
+    "instrument_key": "NSE_EQ|INE238A01034"
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "name": "Bajaj Finance Ltd",
+    "sector": "NBFC",
+    "domain": "finance",
+    "main_business": "Leading non-banking financial company providing consumer and business loans",
+    "products_services": [
+      "Consumer Loans",
+      "SME Loans",
+      "Commercial Lending",
+      "Wealth Management",
+      "Insurance Distribution"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Bajaj Finance is India's most diversified NBFC. It offers loans across various categories including consumer durable loans, lifestyle loans, and digital product finance.",
+    "instrument_key": "NSE_EQ|INE296A01024"
+  },
+  {
+    "symbol": "MARUTI",
+    "name": "Maruti Suzuki India Ltd",
+    "sector": "Automobile",
+    "domain": "manufacturing",
+    "main_business": "India's largest passenger car manufacturer",
+    "products_services": [
+      "Passenger Vehicles",
+      "Hatchbacks",
+      "Sedans",
+      "SUVs",
+      "After-Sales Service"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Maruti Suzuki India is a subsidiary of Suzuki Motor Corporation, Japan. It is the market leader in India's passenger car segment with over 40% market share.",
+    "instrument_key": "NSE_EQ|INE585B01010"
+  },
+  {
+    "symbol": "HCLTECH",
+    "name": "HCL Technologies Ltd",
+    "sector": "IT Services",
+    "domain": "technology",
+    "main_business": "Global IT services and consulting company",
+    "products_services": [
+      "Software Development",
+      "IT Consulting",
+      "Cloud Services",
+      "Digital Transformation",
+      "Engineering Services"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "HCL Technologies is an Indian multinational IT services and consulting company. It is one of the leading global technology companies.",
+    "instrument_key": "NSE_EQ|INE860A01027"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries Ltd",
+    "sector": "Pharma",
+    "domain": "healthcare",
+    "main_business": "India's largest pharmaceutical company",
+    "products_services": [
+      "Pharmaceutical Products",
+      "APIs",
+      "Generic Drugs",
+      "Specialty Medicine",
+      "OTC Products"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Sun Pharma is the largest pharmaceutical company in India and the world's fourth-largest specialty generic pharmaceutical company. It manufactures and markets generic drugs and APIs.",
+    "instrument_key": "NSE_EQ|INE044A01036"
+  },
+  {
+    "symbol": "TITAN",
+    "name": "Titan Company Ltd",
+    "sector": "Jewellery",
+    "domain": "consumer",
+    "main_business": "Leading jewellery and watches manufacturer",
+    "products_services": [
+      "Jewellery (Tanishq)",
+      "Watches (Titan, Fastrack)",
+      "Eyewear",
+      "Accessories"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Titan Company is a joint venture of TATA Group and Tamil Nadu Industrial Development Corporation. It is India's leading jewellery and watch manufacturer.",
+    "instrument_key": "NSE_EQ|INE280A01028"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "name": "UltraTech Cement Ltd",
+    "sector": "Cement",
+    "domain": "infrastructure",
+    "main_business": "India's largest cement company",
+    "products_services": [
+      "Cement",
+      "Ready Mix Concrete",
+      "Building Materials"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "UltraTech Cement is India's largest manufacturer of grey cement, Ready Mix Concrete (RMC), and white cement. It is part of the Aditya Birla Group.",
+    "instrument_key": "NSE_EQ|INE481G01011"
+  },
+  {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd",
+    "sector": "IT Services",
+    "domain": "technology",
+    "main_business": "Global IT services and consulting company",
+    "products_services": [
+      "Software Development",
+      "IT Consulting",
+      "Cloud Services",
+      "Digital Transformation",
+      "Business Process Services"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Wipro is a leading global information technology, consulting, and business process services company. It helps clients do business better leveraging digital technologies.",
+    "instrument_key": "NSE_EQ|INE075A01022"
+  },
+  {
+    "symbol": "ADANIENT",
+    "name": "Adani Enterprises Ltd",
+    "sector": "Diversified",
+    "domain": "conglomerate",
+    "main_business": "Flagship company of Adani Group with diverse business interests",
+    "products_services": [
+      "Airport Management",
+      "Road Infrastructure",
+      "Renewable Energy",
+      "Data Centers",
+      "Mining Services"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Adani Enterprises is the flagship company of the Adani Group. It is involved in trading and export of agro commodities, coal mining, power generation, and infrastructure development.",
+    "instrument_key": "NSE_EQ|INE423A01024"
+  },
+  {
+    "symbol": "ONGC",
+    "name": "Oil & Natural Gas Corporation Ltd",
+    "sector": "Oil & Gas",
+    "domain": "energy",
+    "main_business": "India's largest oil and gas exploration company",
+    "products_services": [
+      "Oil Exploration",
+      "Natural Gas",
+      "Petroleum Products",
+      "Offshore Drilling"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "ONGC is India's largest oil and gas exploration and production company. It contributes around 70% of India's crude oil production and 84% of natural gas production.",
+    "instrument_key": "NSE_EQ|INE213A01029"
+  },
+  {
+    "symbol": "NTPC",
+    "name": "NTPC Ltd",
+    "sector": "Power",
+    "domain": "energy",
+    "main_business": "India's largest power generation company",
+    "products_services": [
+      "Power Generation",
+      "Power Distribution",
+      "Renewable Energy",
+      "Coal Mining"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "NTPC is India's largest energy conglomerate. It is engaged in the business of generation of electricity and allied activities.",
+    "instrument_key": "NSE_EQ|INE733E01010"
+  },
+  {
+    "symbol": "TATAMOTORS",
+    "name": "Tata Motors Ltd",
+    "sector": "Automobile",
+    "domain": "manufacturing",
+    "main_business": "Leading automobile manufacturer",
+    "products_services": [
+      "Passenger Vehicles",
+      "Commercial Vehicles",
+      "Electric Vehicles",
+      "Luxury Cars (Jaguar Land Rover)"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Tata Motors is India's largest automobile company. It is the leader in commercial vehicles and among the top in passenger vehicles. It also owns Jaguar Land Rover.",
+    "instrument_key": "NSE_EQ|INE155A01022"
+  },
+  {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corporation of India Ltd",
+    "sector": "Power",
+    "domain": "energy",
+    "main_business": "Central transmission utility of India",
+    "products_services": [
+      "Power Transmission",
+      "Grid Infrastructure",
+      "Telecom Infrastructure",
+      "Consultancy Services"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Power Grid Corporation is engaged in power transmission. It is responsible for around 50% of total power transmission in India.",
+    "instrument_key": "NSE_EQ|INE752E01010"
+  },
+  {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra Ltd",
+    "sector": "Automobile",
+    "domain": "manufacturing",
+    "main_business": "Leading automobile and farm equipment manufacturer",
+    "products_services": [
+      "Passenger Vehicles",
+      "Commercial Vehicles",
+      "Tractors",
+      "Farm Equipment",
+      "Electric Vehicles"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Mahindra & Mahindra is a leading automobile manufacturer in India. It is the largest tractor manufacturer in the world by volume and a leading SUV manufacturer.",
+    "instrument_key": "NSE_EQ|INE101A01026"
+  },
+  {
+    "symbol": "NESTLEIND",
+    "name": "Nestle India Ltd",
+    "sector": "FMCG",
+    "domain": "consumer",
+    "main_business": "Food and beverage company",
+    "products_services": [
+      "Milk Products",
+      "Nutrition",
+      "Beverages",
+      "Prepared Dishes",
+      "Confectionery"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Nestle India is a subsidiary of Nestle S.A. of Switzerland. It manufactures products including infant food, milk products, beverages, noodles, and chocolates.",
+    "instrument_key": "NSE_EQ|INE239A01016"
+  },
+  {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd",
+    "sector": "Mining",
+    "domain": "resources",
+    "main_business": "World's largest coal producer",
+    "products_services": [
+      "Coal Mining",
+      "Coal Distribution",
+      "Coking Coal",
+      "Non-Coking Coal"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Coal India is a coal mining and refining company. It is the largest coal producer in the world and accounts for over 80% of India's coal production.",
+    "instrument_key": "NSE_EQ|INE522F01014"
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "name": "Bajaj Finserv Ltd",
+    "sector": "Financial Services",
+    "domain": "finance",
+    "main_business": "Financial services holding company",
+    "products_services": [
+      "Life Insurance",
+      "General Insurance",
+      "Wealth Management",
+      "Lending",
+      "Asset Management"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Bajaj Finserv is the holding company for financial services businesses of Bajaj Group. Its subsidiaries include Bajaj Finance and Bajaj Allianz.",
+    "instrument_key": "NSE_EQ|INE918I01026"
+  },
+  {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra Ltd",
+    "sector": "IT Services",
+    "domain": "technology",
+    "main_business": "IT services and consulting company focused on telecommunications",
+    "products_services": [
+      "Software Development",
+      "IT Consulting",
+      "Cloud Services",
+      "Digital Transformation",
+      "Network Services"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Tech Mahindra is a provider of information technology and business process outsourcing services. It is focused on the telecommunications industry.",
+    "instrument_key": "NSE_EQ|INE669C01036"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Ltd",
+    "sector": "Steel",
+    "domain": "manufacturing",
+    "main_business": "India's largest integrated steel producer",
+    "products_services": [
+      "Steel Products",
+      "Metal Manufacturing",
+      "Mining",
+      "Ferro Alloys"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Tata Steel is one of the world's leading steel producers. It is India's largest and most diversified steel producer with operations in 26 countries.",
+    "instrument_key": "NSE_EQ|INE081A01012"
+  },
+  {
+    "symbol": "HDFCLIFE",
+    "name": "HDFC Life Insurance Company Ltd",
+    "sector": "Insurance",
+    "domain": "finance",
+    "main_business": "Life insurance provider",
+    "products_services": [
+      "Life Insurance",
+      "Term Insurance",
+      "ULIP",
+      "Pension Plans",
+      "Health Insurance"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "HDFC Life Insurance is one of India's leading life insurance companies. It offers a range of individual and group insurance solutions.",
+    "instrument_key": "NSE_EQ|INE795G01014"
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "name": "Adani Ports and Special Economic Zone Ltd",
+    "sector": "Ports",
+    "domain": "logistics",
+    "main_business": "India's largest commercial port operator",
+    "products_services": [
+      "Port Operations",
+      "Cargo Handling",
+      "Logistics",
+      "SEZ Development"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Adani Ports and SEZ is India's largest commercial port operator. It has presence across 10 domestic ports handling over 25% of India's cargo.",
+    "instrument_key": "NSE_EQ|INE742F01042"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "name": "Divi's Laboratories Ltd",
+    "sector": "Pharma",
+    "domain": "healthcare",
+    "main_business": "Pharmaceutical manufacturer specializing in APIs",
+    "products_services": [
+      "Active Pharmaceutical Ingredients",
+      "Generic APIs",
+      "Custom Synthesis",
+      "Intermediates"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Divi's Laboratories is a pharmaceutical company engaged in manufacturing active pharmaceutical ingredients, intermediates, and generic pharmaceuticals.",
+    "instrument_key": "NSE_EQ|INE361B01024"
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "name": "IndusInd Bank Ltd",
+    "sector": "Banking",
+    "domain": "finance",
+    "main_business": "Private sector bank",
+    "products_services": [
+      "Retail Banking",
+      "Corporate Banking",
+      "Loans",
+      "Credit Cards",
+      "Investment Services",
+      "Microfinance"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "IndusInd Bank is an Indian new generation private sector bank. It offers commercial, transactional, and electronic banking products and services.",
+    "instrument_key": "NSE_EQ|INE095A01012"
+  },
+  {
+    "symbol": "GRASIM",
+    "name": "Grasim Industries Ltd",
+    "sector": "Diversified",
+    "domain": "conglomerate",
+    "main_business": "Diversified conglomerate of Aditya Birla Group",
+    "products_services": [
+      "Viscose Staple Fibre",
+      "Cement",
+      "Chemicals",
+      "Textiles",
+      "Financial Services"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Grasim Industries is the flagship company of Aditya Birla Group. It is a diversified company with interests in cement, VSF, chemicals, textiles, and financial services.",
+    "instrument_key": "NSE_EQ|INE047A01021"
+  },
+  {
+    "symbol": "CIPLA",
+    "name": "Cipla Ltd",
+    "sector": "Pharma",
+    "domain": "healthcare",
+    "main_business": "Pharmaceutical company",
+    "products_services": [
+      "Pharmaceutical Products",
+      "APIs",
+      "Generic Drugs",
+      "Respiratory Products",
+      "Antiretroviral Drugs"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Cipla is a global pharmaceutical company focused on complex generics, respiratory, and anti-retroviral therapies. It operates in over 80 countries.",
+    "instrument_key": "NSE_EQ|INE059A01026"
+  },
+  {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy's Laboratories Ltd",
+    "sector": "Pharma",
+    "domain": "healthcare",
+    "main_business": "Pharmaceutical company",
+    "products_services": [
+      "Pharmaceutical Products",
+      "APIs",
+      "Generic Drugs",
+      "Biosimilars",
+      "OTC Products"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Dr. Reddy's Laboratories is a leading Indian pharmaceutical company. It manufactures and markets generic drugs, active pharmaceutical ingredients, and biosimilars.",
+    "instrument_key": "NSE_EQ|INE089A01023"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd",
+    "sector": "Automobile",
+    "domain": "manufacturing",
+    "main_business": "Manufacturer of motorcycles and commercial vehicles",
+    "products_services": [
+      "Royal Enfield Motorcycles",
+      "Commercial Vehicles",
+      "Spare Parts"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Eicher Motors is the parent company of Royal Enfield, the global leader in mid-sized motorcycles. It also has a joint venture with Volvo for commercial vehicles.",
+    "instrument_key": "NSE_EQ|INE066A01013"
+  },
+  {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum Corporation Ltd",
+    "sector": "Oil & Gas",
+    "domain": "energy",
+    "main_business": "Oil refining and marketing company",
+    "products_services": [
+      "Petroleum Products",
+      "Natural Gas",
+      "LPG",
+      "Aviation Fuel",
+      "Lubricants"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Bharat Petroleum is a government-owned oil and gas company. It is engaged in refining of crude oil and marketing of petroleum products.",
+    "instrument_key": "NSE_EQ|INE029A01011"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "name": "JSW Steel Ltd",
+    "sector": "Steel",
+    "domain": "manufacturing",
+    "main_business": "India's leading integrated steel manufacturer",
+    "products_services": [
+      "Steel Products",
+      "Metal Manufacturing",
+      "Mining",
+      "Flat Products"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "JSW Steel is India's leading integrated steel manufacturer. It is part of the JSW Group and has a presence in steel manufacturing, energy, infrastructure, and cement.",
+    "instrument_key": "NSE_EQ|INE019A01038"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "name": "Apollo Hospitals Enterprise Ltd",
+    "sector": "Healthcare",
+    "domain": "healthcare",
+    "main_business": "Leading healthcare provider",
+    "products_services": [
+      "Hospitals",
+      "Diagnostic Services",
+      "Pharmacies",
+      "Primary Care Clinics",
+      "Health Insurance"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Apollo Hospitals is India's first corporate hospital and Asia's foremost integrated healthcare services provider. It operates hospitals, pharmacies, and diagnostic clinics.",
+    "instrument_key": "NSE_EQ|INE437A01024"
+  },
+  {
+    "symbol": "BRITANNIA",
+    "name": "Britannia Industries Ltd",
+    "sector": "FMCG",
+    "domain": "consumer",
+    "main_business": "Leading food and beverage company",
+    "products_services": [
+      "Biscuits",
+      "Bread",
+      "Cakes",
+      "Dairy Products",
+      "Rusk"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Britannia Industries is one of India's leading food companies. It is known for its biscuit brands and also manufactures dairy products and bakery items.",
+    "instrument_key": "NSE_EQ|INE216A01030"
+  },
+  {
+    "symbol": "HINDALCO",
+    "name": "Hindalco Industries Ltd",
+    "sector": "Metals",
+    "domain": "manufacturing",
+    "main_business": "Metals and mining company",
+    "products_services": [
+      "Aluminium",
+      "Copper",
+      "Metal Products",
+      "Alumina",
+      "Downstream Products"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Hindalco Industries is the metals flagship company of the Aditya Birla Group. It is one of Asia's largest integrated aluminium producers and a leading copper producer.",
+    "instrument_key": "NSE_EQ|INE038A01020"
+  },
+  {
+    "symbol": "HEROMOTOCO",
+    "name": "Hero MotoCorp Ltd",
+    "sector": "Automobile",
+    "domain": "manufacturing",
+    "main_business": "World's largest two-wheeler manufacturer",
+    "products_services": [
+      "Motorcycles",
+      "Scooters",
+      "Spare Parts",
+      "After-Sales Service"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Hero MotoCorp is the world's largest manufacturer of motorcycles and scooters in terms of unit volumes. It sells over 7 million units annually.",
+    "instrument_key": "NSE_EQ|INE158A01026"
+  },
+  {
+    "symbol": "SBILIFE",
+    "name": "SBI Life Insurance Company Ltd",
+    "sector": "Insurance",
+    "domain": "finance",
+    "main_business": "Life insurance provider",
+    "products_services": [
+      "Life Insurance",
+      "Term Insurance",
+      "ULIP",
+      "Pension Plans",
+      "Health Insurance",
+      "Group Insurance"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "SBI Life Insurance is one of India's leading private life insurers. It is a joint venture between State Bank of India and BNP Paribas Cardif.",
+    "instrument_key": "NSE_EQ|INE123W01016"
+  },
+  {
+    "symbol": "TATACONSUM",
+    "name": "Tata Consumer Products Ltd",
+    "sector": "FMCG",
+    "domain": "consumer",
+    "main_business": "Consumer products company",
+    "products_services": [
+      "Tea (Tata Tea)",
+      "Coffee",
+      "Salt",
+      "Pulses",
+      "Spices",
+      "Ready-to-Eat Products"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Tata Consumer Products is a part of the Tata Group. It is engaged in the business of branded tea, coffee, water, and other food and beverages.",
+    "instrument_key": "NSE_EQ|INE192A01025"
+  },
+  {
+    "symbol": "LTIM",
+    "name": "LTIMindtree Ltd",
+    "sector": "IT Services",
+    "domain": "technology",
+    "main_business": "IT services and consulting company",
+    "products_services": [
+      "Software Development",
+      "IT Consulting",
+      "Cloud Services",
+      "Digital Transformation",
+      "Data Analytics"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "LTIMindtree is a global technology consulting and digital solutions company. It was formed from the merger of L&T Infotech and Mindtree.",
+    "instrument_key": "NSE_EQ|INE214T01019"
+  },
+  {
+    "symbol": "ADANIGREEN",
+    "name": "Adani Green Energy Ltd",
+    "sector": "Renewable Energy",
+    "domain": "energy",
+    "main_business": "Renewable energy company",
+    "products_services": [
+      "Solar Power",
+      "Wind Power",
+      "Renewable Energy Projects",
+      "Power Distribution"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Adani Green Energy is one of the largest renewable energy companies in India. It develops, owns, and operates utility-scale grid-connected solar and wind farm projects.",
+    "instrument_key": "NSE_EQ|INE364U01010"
+  },
+  {
+    "symbol": "TRENT",
+    "name": "Trent Ltd",
+    "sector": "Retail",
+    "domain": "consumer",
+    "main_business": "Retail company of Tata Group",
+    "products_services": [
+      "Fashion Retail (Westside)",
+      "Hypermarkets (Star Bazaar)",
+      "Luxury Retail (Zudio)",
+      "E-commerce"
+    ],
+    "market_cap_category": "Large Cap",
+    "about": "Trent is the retail arm of the Tata Group. It operates Westside, Zudio, and Star fashion retail stores across India.",
+    "instrument_key": "NSE_EQ|INE849A01020"
+  }
+]
